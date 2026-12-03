@@ -1,0 +1,47 @@
+﻿車站編號,車站中文名稱,車站英文名稱,Longitude,Latitude
+C1,籬仔內站,Lizihnei,120.3246512,22.6046547
+C2,凱旋瑞田站,Kaisyuan Rueitian,120.3197511,22.5995071
+C3,前鎮之星站,Cianjhen Star,120.3153478,22.5954767
+C4,凱旋中華站,Kaisyuan Jhonghua,120.310496,22.5936295
+C5,夢時代站,Dream Mall,120.3049849,22.5948593
+C6,經貿園區站,Commerce and Trade Park,120.3026403,22.6009345
+C7,軟體園區站,Software Technology Park,120.3008122,22.6056585
+C8,高雄展覽館站,Kaohsiung Exhibition Center,120.2980026,22.6101078
+C9,旅運中心站,Cruise Terminal,120.2934187,22.6115998
+C10,光榮碼頭站,Glory Pier,120.2931869,22.6167276
+C11,真愛碼頭站,Love Pier,120.2894459,22.61929
+C12,駁二大義站,Dayi Pier-2,120.2841808,22.6185377
+C13,駁二蓬萊站,Penglai Pier-2,120.2799125,22.6204699
+C14,哈瑪星站,Hamasen,120.2758292,22.6215919
+C15,壽山公園站,Shoushan Park,120.2786,22.62654
+C16,文武聖殿站,Wenwu Temple,120.2807,22.62959
+C17,鼓山區公所站,Gushan District Office,120.2826,22.6359
+C18,鼓山站,Gushan,120.2810928,22.642009
+C19,馬卡道站,Makadao,120.2814855,22.6470528
+C20,臺鐵美術館站,TRA Museum of Fine Arts,120.2817916,22.65211753
+C21A,內惟藝術中心站,Neiwei Arts Center,120.2828856,22.65500075
+C21,美術館站,Kaohsiung Museum of Fine Arts,120.2872437,22.65504612
+C22,聯合醫院站,Kaohsiung Municipal United Hospital,120.2909322,22.65480602
+C23,龍華國小站,Longhua Elementary School,120.2946752,22.65447406
+C24(順行),愛河之心站,Heart of Love River,120.3027531,22.65603647
+C24(逆行),愛河之心站,Heart of Love River,120.3038127,22.65628773
+C25(順行),新上國小站,Sinshang Elementary School,120.3083518,22.65667514
+C25(逆行),新上國小站,Sinshang Elementary School,120.3092359,22.65657845
+C26(順行),大順民族站,Dashun Minzu,120.3149847,22.65555967
+C26(逆行),大順民族站,Dashun Minzu,120.3159292,22.65535303
+C27(順行),灣仔內站(大順鼎山),Wanzihnei(Dashun Dingshan),120.3185601,22.65375623
+C27(逆行),灣仔內站(大順鼎山),Wanzihnei(Dashun Dingshan),120.319221,22.65335516
+C28(順行),高雄高工站,Kaohsiung Industrial High School,120.3238178,22.65001014
+C28(逆行),高雄高工站,Kaohsiung Industrial High School,120.324533,22.64953119
+C29(順行),樹德家商站,Shu-Te Home-Economics & Commercial High School,120.3262116,22.64414704
+C29(逆行),樹德家商站,Shu-Te Home-Economics & Commercial High School,120.3265487,22.64337399
+C30(順行),科工館站,Science and Technology Museum,120.3273676,22.63752371
+C30(逆行),科工館站,Science and Technology Museum,120.3270061,22.63643343
+C31(順行),聖功醫院站(道明中學),St.Joseph Hospital(St. Dominic Catholic High School),120.3258383,22.6331814
+C31(逆行),聖功醫院站(道明中學),St.Joseph Hospital(St. Dominic Catholic High School),120.3253824,22.63240787
+C32,凱旋公園站,Kaisyuan Park,120.32283,22.62945
+C33,衛生局站,Department of Health,120.32368,22.6252
+C34,五權國小站,Wucyuan Elementary School,120.32519,22.62121
+C35,凱旋武昌站,Kaisyuan Wuchang,120.32685,22.616931
+C36,凱旋二聖站,Kaisyuan Ersheng,120.327175,22.612526
+C37,輕軌機廠站,LRT Depot,120.326069,22.608503
